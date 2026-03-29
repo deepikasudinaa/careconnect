@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CareConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    
+    <header>
+      <h1>🏥 CareConnect</h1>
+      <p>Your Health Support Partner</p>
+    </header>
+
+    <!-- Patient Form -->
+    <div class="card">
+      <h2>Patient Support</h2>
+      <form id="supportForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="text" id="problem" placeholder="Describe your issue" required>
+        <input type="text" id="location" placeholder="Location">
+        <button type="submit">Submit Request</button>
+      </form>
+      <p id="response" class="success"></p>
+    </div>
+
+    <!-- AI Section -->
+    <div class="card">
+      <h2>🤖 AI Health Assistant</h2>
+      <div class="chatbox">
+        <input type="text" id="question" placeholder="Ask your question...">
+        <button onclick="askAI()">Ask</button>
+      </div>
+      <p id="aiResponse" class="ai"></p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+<script src="script.js"></script>
+</html>
